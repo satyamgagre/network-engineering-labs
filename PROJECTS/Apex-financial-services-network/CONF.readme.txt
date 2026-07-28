@@ -1,0 +1,14 @@
+1x router 2911
+1x cloud
+2x multilayer switch 3 3650
+
+
+APEX FINANCIAL SERVICES NETWORK
+
+power on interfaces of router
+
+give power suppy to l3 switch
+
+SHUT DOWN THE ROUTER AND ADD HWIC-2T MODULE TO ADD EXTRA PORTS
+
+CONNECT ROUTER TO ISP WITH SERIAL DCE CABLE
